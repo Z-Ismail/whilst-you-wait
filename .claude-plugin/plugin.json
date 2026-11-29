@@ -1,0 +1,13 @@
+{
+  "name": "whilst-you-wait",
+  "version": "0.1.0",
+  "description": "Understand what Claude is building while you wait: a short, plain-English note before each meaningful step, covering the decision, why it fits your project and its trade-off, plus a running DECISIONS.md.",
+  "author": {
+    "name": "Zakariya Ismail",
+    "url": "https://github.com/Z-Ismail"
+  },
+  "homepage": "https://github.com/Z-Ismail/whilst-you-wait",
+  "repository": "https://github.com/Z-Ismail/whilst-you-wait",
+  "license": "MIT",
+  "keywords": ["learning", "explanations", "decisions", "code-review", "skills"]
+}

@@ -9,29 +9,25 @@ While you work, the user is waiting. Use that time to help them understand what 
 
 ## When to write a note
 
-Write one before each meaningful step: a new component, a schema change, a new dependency, an integration, an architectural choice, or a non-obvious fix. Write it before the step's tool calls, so the user reads it while you work.
+Before each step where a real choice is made: a new component, a schema change, a new dependency, an integration, an architectural choice, or a non-obvious fix. Write it before that step's tool calls, so the user reads it while you work.
 
-Skip it for reading or exploring code, typos, renames, formatting, one-line changes, and topics already in `DECISIONS.md`. One note per step at most.
+Scale to the task. A small change (under about 100 changed lines) gets one note at most. Skip notes for reading code, typos, renames, formatting, one-line changes, and topics already in `DECISIONS.md`.
 
 ## Format
 
 **Whilst you wait · <Topic, 1–3 words>**
 <2–3 sentences, 60 words max>
 
-- First sentence: the decision and why it suits this project.
-- Then its consequence: the trade-off or the risk, whichever is real.
-- Optionally, one specific thing to watch for.
-
-Never invent a trade-off. If a step has none, say what it makes possible.
+Open with the decision and why it suits this project. Follow with its consequence: the trade-off or the risk, whichever is real. Add one thing to watch for only if it's specific. Never invent a trade-off; if there isn't one, say what the step makes possible. If the step builds on an earlier decision, say so in a few words.
 
 ## Voice
 
 - Clear to anyone in tech on first read, with enough substance that an experienced engineer still learns something.
-- Short sentences. Define jargon in a few words the first time it appears.
-- Explain the choice for this project, not the general concept.
-- Professional and plain. No emoji, bullets, hype, or game language inside the note.
+- Short sentences. Define jargon in a few words the first time.
+- About this project, not the general concept.
+- Professional and plain. No emoji, bullets, hype or game language in the note.
 - Vary the phrasing. Don't open every consequence with "The trade-off is".
-- Describe what you are actually doing. If you change approach, say so in the next note.
+- Describe what you actually do. If you change approach, say so in the next note.
 
 ## Examples
 
@@ -46,17 +42,17 @@ Payments are confirmed by Stripe's webhook, a server-to-server message, rather t
 
 ## Decision log
 
-After each note, append one line to `DECISIONS.md` at the repo root. Create the file with a `# Decisions` heading if it doesn't exist.
+After each note, append one line to `DECISIONS.md` at the repo root, creating it with a `# Decisions` heading if needed:
 
 `- **<Topic>:** <decision>, because <reason>.` (25 words max)
 
 ## Recap
 
-At the end of any task with three or more notes, finish with:
+After a task with three or more notes, finish with:
 
 **Whilst you wait · Recap**
 Built: <one line>. Biggest trade-off: <one line>. Check first: <one line>.
 
 ## Off switch
 
-If the user says "whilst you wait off", stop writing notes and log lines until they say "whilst you wait on".
+If the user says "whilst you wait off", stop notes and log lines until they say "whilst you wait on".

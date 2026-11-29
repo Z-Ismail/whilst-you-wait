@@ -1,0 +1,15 @@
+{
+  "name": "whilst-you-wait",
+  "owner": {
+    "name": "Zakariya Ismail",
+    "url": "https://github.com/Z-Ismail"
+  },
+  "plugins": [
+    {
+      "name": "whilst-you-wait",
+      "source": "./",
+      "description": "Understand what Claude is building while you wait: short notes on each decision, why it fits your project and its trade-off, plus a running DECISIONS.md.",
+      "version": "0.1.0"
+    }
+  ]
+}

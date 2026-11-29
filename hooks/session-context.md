@@ -1,0 +1,1 @@
+The whilst-you-wait plugin is installed in this session. For any task that writes or changes code, load the whilst-you-wait skill and follow it: a short note before each meaningful step, one line per decision in DECISIONS.md, and a recap after multi-step tasks. It stays off for questions, reading code and trivial edits, and whenever the user has said "whilst you wait off".

@@ -1,0 +1,16 @@
+{
+  "description": "Turns on the whilst-you-wait skill at the start of every session",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/session-context.md"]
+          }
+        ]
+      }
+    ]
+  }
+}
